@@ -31,7 +31,7 @@ Most of my work lives in private repos for now. Here is what is cooking:
 
 | Project | What it is | Status |
 |---|---|---|
-| **Toki** | A companion agent with a voice, a face and a memory | 🔒 private, in progress |
+| **Heild** | A companion agent with a voice, a face and a memory | 🔒 private, in progress |
 | **Life Dashboard** | One screen for workouts, tasks and my calendar | 🔒 private, daily use |
 | **Desk Lab** | 3D printed gadgets and a Stream Deck setup | 🔒 private, always tinkering |
 

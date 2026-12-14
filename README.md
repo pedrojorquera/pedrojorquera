@@ -14,7 +14,7 @@ const pedro = {
   location: "Madrid, Spain 🇪🇸",
 
   building: [
-    "Toki, a personal AI companion with voice and avatar",
+    "Heild, a personal AI companion with voice and avatar",
     "A life dashboard: gym, tasks and calendar in one place",
     "Useful gadgets, 3D printed",
   ],
@@ -43,7 +43,7 @@ Most of my work lives in private repos for now. Here is what is cooking:
 
 ## `> contact --all`
 
-[LinkedIn]([https://www.linkedin.com/in/TU_USUARIO](https://www.linkedin.com/in/pedro-jorquera-hoyas-9691b2231/)) · [Web](https://elvelcros.com) · [Email](mailto:pedrrojh@gmail.com) · [Instagram](https://www.instagram.com/elvelcros_) · [TikTok](https://www.tiktok.com/@elvelcros)
+[LinkedIn](https://www.linkedin.com/in/pedro-jorquera-hoyas-9691b2231/) · [Instagram](https://www.instagram.com/elvelcros_) · [TikTok](https://www.tiktok.com/@elvelcros)
 
 ---
 
